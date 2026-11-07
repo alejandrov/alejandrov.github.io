@@ -227,6 +227,7 @@ const projects = [
         { title: 'Laboratorio de agentes IA', type: 'LAB', target: '#lab' },
         { title: 'Stack técnico · tecnologías', type: 'SECCIÓN', target: '#skills' },
         { title: 'Experiencia profesional', type: 'SECCIÓN', target: '#experience' },
+        { title: 'Educación · formación académica', type: 'SECCIÓN', target: '#education', keywords: 'Universidad Autónoma de Zacatecas Ingeniero en Sistemas Computacionales 2002 2007' },
         { title: 'Contacto · iniciar un proyecto', type: 'SECCIÓN', target: '#contact' },
         ...projects.map((project, index) => ({ title: project.title, type: 'PROYECTO', index, keywords: project.tech.join(' ') + ' ' + project.description })),
         ...$$('[data-service]').map(item => ({ title: item.dataset.service, type: 'SERVICIO', target: '#contact', service: item.dataset.service }))
