@@ -132,6 +132,38 @@ const projects = [
         "slug": "smarthub",
         "problem": "Coordinar clientes, proyectos y tareas sin perder el contexto del trabajo.",
         "solution": "Un espacio de gestión que reúne clientes, tableros, calendario y recursos."
+    },
+    {
+        "title": "Volta Fintech",
+        "description": "Plataforma web para una fintech empresarial que presenta soluciones de pagos, automatización e inteligencia artificial, con una experiencia digital orientada a clientes y a la gestión comercial.",
+        "impact": "Enfoque: conectar soluciones financieras y herramientas digitales con las necesidades de cada negocio.",
+        "image": "assets/volta-fintech-card.jpg",
+        "url": "https://voltafintech.com/",
+        "tech": [
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB"
+        ],
+        "slug": "volta-fintech",
+        "problem": "Presentar de manera clara soluciones financieras y tecnológicas para negocios con distintas necesidades.",
+        "solution": "Una plataforma web que reúne información de pagos, soluciones de software y automatización, y facilita el contacto para solicitar una propuesta comercial."
+    },
+    {
+        "title": "Kronos IA",
+        "description": "Plataforma SaaS de gestión de jornada laboral para empresas, con registro de asistencia, planificación de horarios, incidencias, documentación y asistencia inteligente para apoyar decisiones.",
+        "impact": "Enfoque: centralizar la gestión del tiempo y los registros laborales con una experiencia diferenciada por perfil.",
+        "image": "assets/kronos-ia-card.jpg",
+        "url": "https://kronos-ia.com/",
+        "tech": [
+            "React",
+            "Node.js",
+            "MongoDB",
+            "PWA"
+        ],
+        "slug": "kronos-ia",
+        "problem": "Organizar asistencia, horarios y evidencias de jornada cuando las empresas tienen equipos y centros de trabajo diversos.",
+        "solution": "Una plataforma que centraliza registros de jornada, planificación, seguimiento y documentación para facilitar la operación diaria."
     }
 ];
 (() => {
