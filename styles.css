@@ -2790,3 +2790,25 @@ body:has(dialog[open]) {
  .demo-scene:not([hidden]) { animation:demo-reveal .35s ease-out; }
  @keyframes demo-reveal { from { opacity:.4; transform:translateY(6px); } to { opacity:1; transform:none; } }
 }
+
+/* Language navigation: compact, accessible, and independent of JavaScript. */
+.language-switch {
+    display:inline-flex; align-items:center; justify-content:center;
+    flex:none; min-width:42px; min-height:34px; padding:4px 9px;
+    font-family:var(--mono); font-size:13px; font-weight:700;
+    color:var(--text); border:1px solid var(--line); border-radius:5px;
+    text-decoration:none;
+}
+.language-switch:hover, .language-switch:focus-visible { color:var(--accent); border-color:var(--accent); }
+.case-header .language-switch { margin-left:0; }
+@media(max-width:480px) {
+    .nav-tools { gap:8px; }
+    .language-switch { min-width:34px; padding:4px 6px; }
+    .nav > .logo { font-size:clamp(15px,4vw,20px); }
+    .case-header { gap:12px; }
+}
+@media(max-width:360px) {
+    .nav-tools .command-trigger { gap:3px; padding:4px; }
+    .nav-tools { gap:6px; }
+    .nav { gap:8px; }
+}

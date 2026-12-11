@@ -34,3 +34,7 @@ for i, p in enumerate(projects):
     folder.mkdir(parents=True, exist_ok=True)
     (folder / 'index.html').write_text(markup)
 print(f'Generated {len(projects)} project pages.')
+
+# Keep the English routes and reciprocal language links in sync.
+import runpy
+runpy.run_path(str(root / "scripts/build-english.py"), run_name="__main__")

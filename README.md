@@ -52,3 +52,10 @@ Los cambios se preparan y verifican localmente. Un push o despliegue requiere un
 - Las URL canónicas apuntan al dominio público; las nuevas rutas estarán disponibles allí solo después de publicar con autorización.
 
 <!-- Trigger GitHub Pages rebuild after the 2026-11-05 service incident. -->
+
+## Portafolio bilingüe
+
+- Español: `/`; inglés: `/en/`. Cada ficha tiene una ruta equivalente en `/en/proyectos/<slug>/`.
+- El selector EN/ES enlaza las versiones correspondientes, funciona sin JavaScript y conserva los enlaces canónicos, los metadatos sociales y los recursos compartidos.
+- La traducción está mantenida en `scripts/english.json`. Al cambiar textos o interacciones del contenido original, añade sus traducciones y ejecuta `python3 scripts/build-project-pages.py` (regenera las fichas y la versión inglesa). Para cambios exclusivos de traducción o de la página de inicio, basta con `python3 scripts/build-english.py`.
+- Los archivos de `en/` son generados. No modifiques las copias inglesas de los scripts directamente.
